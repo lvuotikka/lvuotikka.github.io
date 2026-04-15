@@ -1,0 +1,144 @@
+/*div {
+    border: 1 px;
+    border-color: black;
+    border-style: solid;
+}
+*/
+.fjalla-one-regular {
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+html,body {
+    margin: 0;
+    padding: 0;
+    font-family: "Fjalla One", sans-serif;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: white;
+}
+
+li {
+    float: inline-end ;
+}
+
+li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.active {
+    background-color: dimgrey;
+}
+
+.header {
+    background-color: white;
+}
+
+h1{
+    text-align: center;
+    font-family: "Fjalla One", sans-serif;
+}
+
+.About {
+    background-image: url("profiilikuva.JPG");
+    background-position: center;
+    background-size: cover;
+    padding-top: 0;
+}
+
+.About h1 {
+    font-size: 100px;
+    text-align: start;
+    color: #FAF7F2;
+    padding: 350px 0px 350px 0px;
+    font-family: "Fjalla One", sans-serif;
+}
+
+.About h2 {
+    font-size: small;
+    text-align: center;
+    color: #FAF7F2;
+    font-family: "Fjalla One", sans-serif;
+    padding: 20px 10px 10px 10px;
+}
+
+.content {
+    text-align: center;
+    font-size: large;
+    background-color: white;
+    font-family: "Fjalla One", sans-serif;
+}
+
+.content img {
+    width: 100%;
+    padding: 20px 0px 20px 0px;
+}
+
+.footer {
+    background-color: white;
+}
+
+.footer h1 {
+    text-align: center;
+    font-size: 11;
+    color: black;
+    font-family: "Fjalla One", sans-serif;
+}
+
+
+/*.nav {
+    position: sticky;
+    top: 0;
+    background-color: #FAF7F2;
+    padding: 0;
+    border-bottom: #FAF7F2f;
+    z-index: 100;
+}
+
+.nav inner {
+    max-width: max-content;
+    margin: auto;
+    display: flex;
+    align-items: self-start;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: right;
+    gap: 0.5rem;
+    color: black;
+    text-decoration: none;
+    font-size: clamp(40px, 4vw, 48px);
+    font-weight: 700;
+}
+
+.menu {
+    display:block;
+    align-items: right;
+    gap: clamp(1rem, 2vw, 1.5rem);
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    font-size: clamp(0.9rem, 0.9vw, 1.05rem);
+    font-weight: 500;
+    color: black;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    text-shadow: 0 0 10px var(--text);
+}
+    */
